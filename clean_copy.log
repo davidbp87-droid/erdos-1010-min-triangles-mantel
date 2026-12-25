@@ -1,0 +1,7 @@
+witnesses recomputed: 18
+brute n 4 matches exhaustive table
+brute n 5 matches exhaustive table
+brute n 6 matches exhaustive table
+brute n 7 matches exhaustive table
+theorem range t<floor(n/2) confirmed n<=8
+PASS
